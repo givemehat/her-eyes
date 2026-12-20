@@ -3,30 +3,28 @@ import pygame
 import cv2
 import numpy as np
 
-# ---------- REEL EDITION SETTINGS ----------
+# settings
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 VIDEO = os.path.join(BASE_DIR, "her_eyes.mp4")
 
-COLS = 150                   # sharp detail showing eyes, bindi, brows & face contour
+COLS = 150
 FONT_SIZE = 12
-RENDER_FPS = 60              # silky-smooth 60 FPS display
-SPEED = 0.60                 # slow, dreamy blink & subtle movement
-INTRO_SEC = 4.0              # cinematic reveal duration
-CONTRAST_GAMMA = 1.18        # keeps shadows deep black while highlights pop
-CLAHE_BLEND = 0.28           # gently reveals the shadowed eye without washing out blacks
-SCANLINE_ALPHA = 0           # clean, crisp characters (set 15-25 for film scanlines)
+RENDER_FPS = 60
+SPEED = 0.60
+INTRO_SEC = 4.0
+CONTRAST_GAMMA = 1.18
+CLAHE_BLEND = 0.28
+SCANLINE_ALPHA = 0
 BG = (0, 0, 0)
 RAMP = " .:-=+*#%@"
 HIDE_BLACKOUTS = True
 
-# Color presets (cycle with C key): (name, saturation, tint_rgb)
 COLOR_MODES = [
-    ("Crisp Silver-Skin",   0.28, (245, 242, 238)),
-    ("Pure Monochrome",     0.00, (255, 255, 255)),
-    ("Natural Color",       0.55, (255, 248, 242)),
-    ("Warm Amber",          0.15, (255, 218, 175)),
+    ("Silver", 0.28, (245, 242, 238)),
+    ("Mono",   0.00, (255, 255, 255)),
+    ("Color",  0.55, (255, 248, 242)),
+    ("Amber",  0.15, (255, 218, 175)),
 ]
-# -------------------------------------------
 
 
 def find_box(path):

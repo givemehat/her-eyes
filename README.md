@@ -1,25 +1,16 @@
-# Her Eyes — In Living ASCII 🖤
+# Her Eyes
 
-> *"Some people write poetry with ink. I wrote it in `pygame` and `numpy` — just to watch her blink at 60 frames a second."*
+> *I spent three hours teaching a machine how to draw your eyes in text, only to spend the next three hours staring at a window that cannot even look back.*
 
 <p align="center">
-  <img src="preview.png" alt="Her Eyes in ASCII" width="88%">
+  <img src="preview.png" alt="Her Eyes" width="88%">
 </p>
 
-Every glance, every slow blink, and that little bindi — rendered character by character out of pure darkness, one frame at a time.
+People used to paint portraits or write letters. I opened a code editor and turned a video of your eyes into tiny characters on a black screen.
 
----
+It is a little ironic, really. You build something out of cold numbers and loops just to hold onto something warm. Every slow blink, the shadow of your lashes, and that tiny bindi in the center, all made of dots and slashes that somehow still look like you.
 
-### ✨ What It Does
-
-- **Center-Out Reveal:** Characters shimmer into existence from the darkness, tracing her eyes first.
-- **Silky 60 FPS Slow Blink:** Temporal frame interpolation blends every blink and subtle movement smoothly.
-- **4 Aesthetic Tints:** Switch between *Crisp Silver-Skin*, *Pure Monochrome*, *Natural Color*, and *Warm Amber*.
-- **Zero-Clutter Window:** Built to look clean on screen — whether you're just staring at it or recording a Reel.
-
----
-
-### 🚀 Run It
+### To run it
 
 ```bash
 git clone https://github.com/givemehat/her-eyes.git
@@ -28,22 +19,6 @@ pip install -r requirements.txt
 python ascii_eyes.py
 ```
 
----
+### Keys
 
-### ⌨️ Controls
-
-| Key | Action |
-| :--- | :--- |
-| `R` | Restart the reveal from the beginning |
-| `C` | Cycle color moods |
-| `F` | Toggle fullscreen |
-| `↑` / `↓` | Adjust blink & motion speed |
-| `Space` | Pause / resume |
-| `H` | Toggle minimal HUD |
-| `Esc` | Quit |
-
----
-
-<p align="center">
-  <sub>Made with patience, late nights, and a little too much staring at a terminal font.</sub>
-</p>
+`r` starts it over. `c` changes the tint. `f` goes full screen. `space` pauses the blink. `up` and `down` change how fast time moves. `esc` closes the window when you finally decide to stop looking.
