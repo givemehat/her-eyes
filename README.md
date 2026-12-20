@@ -1,14 +1,14 @@
 # Her Eyes
 
-> *I spent three hours teaching a machine how to draw your eyes in text, only to spend the next three hours staring at a window that cannot even look back.*
+> *I am a Computer Science Engineering student. I saw a girl once, and I never quite learned how to forget her eyes.*
 
 <p align="center">
   <img src="preview.png" alt="Her Eyes" width="88%">
 </p>
 
-People used to paint portraits or write letters. I opened a code editor and turned a video of your eyes into tiny characters on a black screen.
+They teach you algorithms, data structures, and how to optimize memory in college. Nobody teaches you what to do when a single glance refuses to leave yours.
 
-It is a little ironic, really. You build something out of cold numbers and loops just to hold onto something warm. Every slow blink, the shadow of your lashes, and that tiny bindi in the center, all made of dots and slashes that somehow still look like you.
+I knew I would never forget her eyes, so I did the only thing a CSE student knows how to do. I wrote a program for them. It is a little ironic to turn something so human into loops and characters on a black screen, yet here it is, for her eyes and for anyone else who has ever tried to keep a memory alive in code.
 
 ### To run it
 
